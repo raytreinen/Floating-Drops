@@ -6,4 +6,4 @@ Each of these programs needs Chebfun, which can be installed from chebfun.org.
 Repository structure:
 - floatingDrops2d/: Solvers for 2d floating drop equilibrium configurations (central, wall, split wall).
 - floatingDrops3d/: Solvers for 3d floating drop equilibrium configurations (axisymmetric central and wall).
-- reproduceFigures/: Scripts to reproduce all figures in the paper.
+- reproduceFigures/: Scripts to reproduce all figures in the paper. Each script can be run as provided.
